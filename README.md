@@ -1,4 +1,4 @@
-# kzhya's Valentine Java Program
+# shiromaruproject | valentine program
 
 A basic **Java Based Program** using Gluon JavaFX that tricks your crush or loved ones to press the **Yes** button.
 
